@@ -1,0 +1,25 @@
+{
+  "source": "KaiDMML/FakeNewsNet current public dataset CSVs",
+  "source_url": "https://github.com/KaiDMML/FakeNewsNet/tree/master/dataset",
+  "matching_policy": "title substring produces review candidates only; no automatic verified joins",
+  "results": {
+    "train": {
+      "n": 360,
+      "counts": {
+        "source_body_not_in_metadata": 313,
+        "ambiguous_title_substring_candidates": 2,
+        "unique_title_substring_candidate": 45
+      },
+      "output": "data/source_metadata/politifact_train_source_matches.jsonl"
+    },
+    "test": {
+      "n": 90,
+      "counts": {
+        "source_body_not_in_metadata": 80,
+        "unique_title_substring_candidate": 9,
+        "ambiguous_title_substring_candidates": 1
+      },
+      "output": "data/source_metadata/politifact_test_source_matches.jsonl"
+    }
+  }
+}

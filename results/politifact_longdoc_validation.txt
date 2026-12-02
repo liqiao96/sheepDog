@@ -1,0 +1,24 @@
+SheepDog train-only validation: first-512 vs tail-512 vs window-mean inference
+Train/validation split: stratified 20%; split seed 1202; train=288 validation=72
+Model seeds: [0, 1, 2]; epochs=5; batch_size=4; max_len=512; stride=384
+No official test examples were used; all methods use the same trained checkpoint per seed.
+
+[<=512] n=35
+head: accuracy 0.8762 +/- 0.0165; macro-F1 0.8732 +/- 0.0156
+tail: accuracy 0.8762 +/- 0.0165; macro-F1 0.8732 +/- 0.0156
+window_mean: accuracy 0.8762 +/- 0.0165; macro-F1 0.8732 +/- 0.0156
+
+[>1024] n=16
+head: accuracy 0.9583 +/- 0.0361; macro-F1 0.8992 +/- 0.0932
+tail: accuracy 0.9792 +/- 0.0361; macro-F1 0.9605 +/- 0.0684
+window_mean: accuracy 0.9583 +/- 0.0361; macro-F1 0.8774 +/- 0.1062
+
+[>512] n=37
+head: accuracy 0.9640 +/- 0.0156; macro-F1 0.9621 +/- 0.0170
+tail: accuracy 0.9459 +/- 0.0000; macro-F1 0.9430 +/- 0.0008
+window_mean: accuracy 0.9459 +/- 0.0270; macro-F1 0.9422 +/- 0.0296
+
+[all] n=72
+head: accuracy 0.9213 +/- 0.0160; macro-F1 0.9211 +/- 0.0163
+tail: accuracy 0.9120 +/- 0.0080; macro-F1 0.9118 +/- 0.0082
+window_mean: accuracy 0.9120 +/- 0.0212; macro-F1 0.9117 +/- 0.0216
